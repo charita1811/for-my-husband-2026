@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>The Beginning ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)
+    ),
+    url("../images/background2.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    animation:zoomBackground 25s infinite alternate;
+
+    color:white;
+
+    font-family:'Segoe UI';
+
+    overflow:hidden;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+@keyframes zoomBackground{
+
+    from{
+        background-size:100%;
+    }
+
+    to{
+        background-size:110%;
+    }
+}
+
+.container{
+
+    max-width:900px;
+
+    text-align:center;
+
+    padding:50px;
+
+    backdrop-filter:blur(6px);
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border-radius:25px;
+
+    box-shadow:
+    0 0 30px rgba(255,255,255,0.08);
+
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+
+    font-size:4rem;
+
+    margin-bottom:40px;
+
+    animation:
+    glow 3s infinite alternate;
+}
+
+@keyframes glow{
+
+    from{
+        text-shadow:
+        0 0 10px white;
+    }
+
+    to{
+        text-shadow:
+        0 0 25px white,
+        0 0 40px white;
+    }
+}
+
+p{
+
+    font-size:1.6rem;
+
+    line-height:2;
+}
+
+button{
+
+    margin-top:60px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:0.4s;
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+    0 0 25px white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Every Story Has A Beginning ❤️</h1>
+
+<p>Sometimes life changes in a moment.</p>
+
+<p>A moment that feels ordinary at first.</p>
+
+<p>A moment that you don't realize you'll remember forever.</p>
+
+<p>This is the story of how mine began.</p>
+
+<button onclick="nextPage()">
+
+Continue →
+
+</button>
+
+</div>
+
+<script>
+
+function nextPage(){
+
+window.location.href =
+"family-meet.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

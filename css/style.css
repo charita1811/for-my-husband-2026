@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    height:100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.55),
+            rgba(0,0,0,0.55)
+        ),
+        url("../images/background.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    overflow:hidden;
+
+    font-family:'Segoe UI', sans-serif;
+
+    animation:zoomBackground 25s infinite alternate;
+}
+
+@keyframes zoomBackground{
+
+    from{
+        background-size:100%;
+    }
+
+    to{
+        background-size:110%;
+    }
+}
+
+.overlay{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.hero-content{
+
+    max-width:900px;
+
+    animation:fadeIn 3s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+#typing{
+
+    color:white;
+
+    font-size:4rem;
+
+    line-height:1.5;
+
+    text-shadow:
+        0 0 20px rgba(255,255,255,0.8);
+}
+
+.start-btn{
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:1.2rem;
+
+    cursor:pointer;
+
+    background:white;
+
+    transition:all 0.4s ease;
+}
+
+.start-btn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+        0 0 30px rgba(255,255,255,0.9);
+}
+
+.stars{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background-image:
+        radial-gradient(white 1px, transparent 1px);
+
+    background-size:50px 50px;
+
+    opacity:0.25;
+
+    animation:moveStars 80s linear infinite;
+
+    pointer-events:none;
+}
+
+@keyframes moveStars{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-1000px);
+    }
+}

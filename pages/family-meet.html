@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>August 9, 2025 ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background-image:
+linear-gradient(
+rgba(0,0,0,0.65),
+rgba(0,0,0,0.65)
+),
+url("../images/background2.jpg");
+
+background-size:cover;
+background-position:center;
+
+animation:zoomBackground 30s infinite alternate;
+
+font-family:'Segoe UI';
+
+color:white;
+
+overflow:hidden;
+}
+
+@keyframes zoomBackground{
+
+from{
+background-size:100%;
+}
+
+to{
+background-size:110%;
+}
+
+}
+
+.container{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:80px;
+
+padding:60px;
+}
+
+.story-image{
+
+width:500px;
+
+border-radius:25px;
+
+box-shadow:
+0 0 50px rgba(255,255,255,0.2);
+
+opacity:0;
+
+transform:
+translateX(-120px)
+scale(0.9);
+
+animation:
+imageReveal 2s forwards;
+}
+
+.text-container{
+
+max-width:650px;
+}
+
+.date{
+
+color:#d4af37;
+
+font-size:1.2rem;
+
+margin-bottom:20px;
+}
+
+.title{
+
+font-size:3.2rem;
+
+margin-bottom:30px;
+
+animation:
+glowTitle 3s infinite alternate;
+}
+
+@keyframes glowTitle{
+
+from{
+text-shadow:
+0 0 10px white;
+}
+
+to{
+text-shadow:
+0 0 25px white,
+0 0 40px white;
+}
+}
+
+.text-container p{
+
+font-size:1.3rem;
+
+line-height:2;
+
+margin-bottom:15px;
+}
+
+.fade1,
+.fade2,
+.fade3,
+.fade4,
+.fade5{
+
+opacity:0;
+}
+
+.fade1{
+animation:appear 1s forwards;
+animation-delay:1.5s;
+}
+
+.fade2{
+animation:appear 1s forwards;
+animation-delay:2.5s;
+}
+
+.fade3{
+animation:appear 1s forwards;
+animation-delay:3.5s;
+}
+
+.fade4{
+animation:appear 1s forwards;
+animation-delay:4.5s;
+}
+
+.fade5{
+animation:appear 1s forwards;
+animation-delay:5.5s;
+}
+
+@keyframes appear{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes imageReveal{
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+.continue-btn{
+
+margin-top:30px;
+
+padding:15px 40px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img
+src="../images/family.jpeg"
+class="story-image">
+
+<div class="text-container">
+
+<div class="date">
+
+August 9, 2025
+
+</div>
+
+<h1 class="title">
+
+I Met A Beautiful Family ❤️
+
+</h1>
+
+<p class="fade1">
+Some days look ordinary when they happen.
+</p>
+
+<p class="fade2">
+This was one of those days.
+</p>
+
+<p class="fade3">
+I met a beautiful family.
+</p>
+
+<p class="fade4">
+What I didn't know was that this moment would quietly become the beginning of the most beautiful chapter of my life.
+</p>
+
+<p class="fade5">
+Because somewhere in that family was the man who would later become my husband. ❤️
+</p>
+
+<button
+class="continue-btn"
+onclick="nextPage()">
+
+Continue →
+
+</button>
+
+<script>
+
+function nextPage(){
+
+window.location.href =
+"first-call.html";
+
+}
+
+</script>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
